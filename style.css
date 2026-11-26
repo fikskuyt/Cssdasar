@@ -1,0 +1,16 @@
+.gambar{
+  display: block;
+  margin:auto;
+}
+.gambar{
+    border-radius: 50%;
+}
+body{
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif
+}
+body{
+     background-color: aqua;
+}
+.hobi{
+    border-width: 40px;
+}
